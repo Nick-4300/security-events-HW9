@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Артефакты запуска (графики можно не коммитить,
+# при необходимости — убрать строки ниже)
+# distribution_by_signature.png
+# distribution_by_event_type.png
